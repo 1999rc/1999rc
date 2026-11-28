@@ -12,6 +12,7 @@ I build machine learning models, neural networks, and data structures from scrat
 - **[collaborative_git-lab](https://github.com/1999rc/collaborative-git-lab):** Practice environment for collaborative Git workflows, branches, and PR management.
 
 ## Reach me
+- mohommedraees@gail.com
 - Open to collaboration on ML, algorithms, and Python open-source projects!
 
 **1999rc/1999rc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
